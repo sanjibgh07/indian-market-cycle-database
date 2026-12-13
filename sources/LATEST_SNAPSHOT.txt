@@ -1,4 +1,4 @@
-retrieved_utc: 2026-12-06T12:28:42Z
-nifty50_commit: 256a3694015d21930ca8a91c659f5adb13143b01
-sensex_commit: 1c355cbb5edd8197d66e16737fce2d47f092b06a
+retrieved_utc: 2026-12-13T18:18:49Z
+nifty50_commit: 30845caf6adfefe9a9b8407486bf58fdf45ff4c3
+sensex_commit: 40ff57d6fc1e060455245e4bafe4fd0b8ff4cd02
 nifty50_stocks_commit: 508787e1f8e07e710e74a58bf6d43f5958fbf48e

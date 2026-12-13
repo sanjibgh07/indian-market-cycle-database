@@ -2,7 +2,7 @@ a315a1e8c756090242f5ab7c110d4f7cb12163fc17a2f859b4d7c7d24cd422b4  index/indian-i
 2bb8243defe5f7889167bc9d2f60d9301679504e63d1acab5245d1d3039da28f  index/indian-index/raw/github/nifty50-historical-data/15sec/2026/NIFTY50_15sec_2026-09.csv
 e9b35e7185f410aa8cfc62e57e9c80ee81337317748a1d6fc71965e770898778  index/indian-index/raw/github/nifty50-historical-data/15sec/2026/NIFTY50_15sec_2026-10.csv
 dcf190b6f614b080dabb698100d0574577ab24f2b1a3b2b045d3666d69ba9632  index/indian-index/raw/github/nifty50-historical-data/15sec/2026/NIFTY50_15sec_2026-11.csv
-2dcd592f8a05f9868fcf43bfb3efb505c279f6e9a6574e1694725e790e2fb5a3  index/indian-index/raw/github/nifty50-historical-data/15sec/2026/NIFTY50_15sec_2026-12.csv
+f18fecc10a036c602fa2214958c33937fa0edfe184900c2a2229b71593da2aa3  index/indian-index/raw/github/nifty50-historical-data/15sec/2026/NIFTY50_15sec_2026-12.csv
 9dca1f48ea1726958241160992c40ac1f61aedfa463b4cba5d9167d4ed38a6b6  index/indian-index/raw/github/nifty50-historical-data/1min/2017/NIFTY50_1min_2017.csv
 898cfbcd09422dbc3afb76c44685348e8229019151766eccfc33bcb5d38f92e2  index/indian-index/raw/github/nifty50-historical-data/1min/2018/NIFTY50_1min_2018.csv
 796b90771e130151e8cdb6251d0e7895a9f65d30cac4799f950638d981e1ef6d  index/indian-index/raw/github/nifty50-historical-data/1min/2019/NIFTY50_1min_2019.csv
@@ -23,7 +23,7 @@ cd4a0ce01b316aacee1cbdbe2fd2aa70c8ab1a159b624353715f912854f726e7  index/indian-i
 489c95b84e7f9fb7e90c80cd09e9410949c8f0eb5e48508c4fe7ccd0d15bd93a  index/indian-index/raw/github/nifty50-historical-data/1min/2026/NIFTY50_1min_2026-09.csv
 86ddc06c9d448eb3867600a408386509d5628d25114a6d9faaef83018314cbf3  index/indian-index/raw/github/nifty50-historical-data/1min/2026/NIFTY50_1min_2026-10.csv
 8f91c1def3b1596c4aa9db24cf1b8a4e3bf885f85774dee91abc6063a38157a6  index/indian-index/raw/github/nifty50-historical-data/1min/2026/NIFTY50_1min_2026-11.csv
-2814a6c131d3fd0c062974b651d3c411c43a8f34ff5ca1d3c51498477416ae9f  index/indian-index/raw/github/nifty50-historical-data/1min/2026/NIFTY50_1min_2026-12.csv
+1365e91e318e78f98104630667f5f65f5163d31f3482e31ef2454a7150965e7c  index/indian-index/raw/github/nifty50-historical-data/1min/2026/NIFTY50_1min_2026-12.csv
 6971476a3d309b79d1234e4574a47e3ebeef1ff4eb4c0444d32950fbdb1ba88b  index/indian-index/raw/github/nifty50-historical-data/LICENSE
 f55e34835c78902866bd38e06aba44a0dd4ebb01cec1919ab812e3c314fe3651  index/indian-index/raw/github/nifty50-historical-data/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  index/indian-index/raw/github/nifty50-historical-data/parquet/.gitkeep
@@ -32,7 +32,7 @@ a315a1e8c756090242f5ab7c110d4f7cb12163fc17a2f859b4d7c7d24cd422b4  index/indian-i
 41ec5118f63a5ebc4eecc4c0c362444f23f985151934e3d47a71ed9872cbb5a4  index/indian-index/raw/github/sensex-historical-data/15sec/2026/SENSEX_15sec_2026-09.csv
 702104126a85854a0f964f17882b54654cb8f54ee7e2e17ca532f3fb8df425a2  index/indian-index/raw/github/sensex-historical-data/15sec/2026/SENSEX_15sec_2026-10.csv
 e856875645360a3869aacc09b4d9da5c3e718a019fb0043fb9b1abd56005b137  index/indian-index/raw/github/sensex-historical-data/15sec/2026/SENSEX_15sec_2026-11.csv
-67f73b734582148a1f2304d390c5a032f06e27caa1632d959e6a72d0eeef3b1b  index/indian-index/raw/github/sensex-historical-data/15sec/2026/SENSEX_15sec_2026-12.csv
+8202ab9b73b86990cfa3233fca32ad35cc624f7aef97bc23b5335c398ea9962e  index/indian-index/raw/github/sensex-historical-data/15sec/2026/SENSEX_15sec_2026-12.csv
 dc02314fccb8b3ef7d81377e916242a9b716c6192f70577a1044e983dacb0d82  index/indian-index/raw/github/sensex-historical-data/1min/2023/SENSEX_1min_2023.csv
 c2671cf8cc0a6a730d9f1f64caf01d0452f96695bcbe591b68de04813f04494f  index/indian-index/raw/github/sensex-historical-data/1min/2024/SENSEX_1min_2024.csv
 87d34e39ecb28fcd476faa394033fe5c5653d5eb41680d240d73ce2532b322aa  index/indian-index/raw/github/sensex-historical-data/1min/2025/SENSEX_1min_2025.csv
@@ -47,7 +47,7 @@ a84a1e049b1d5dd25f347a8ba8ea43ef6c90e4aa65fb6b3bb0e46abbc5438d60  index/indian-i
 7930f04e9ec445e056e2d72977ceff82e4a2ae98149b6290057dd05ce2904e43  index/indian-index/raw/github/sensex-historical-data/1min/2026/SENSEX_1min_2026-09.csv
 990038924bde81069cdf96fd367d3f2b572fdada7bfc0b19048837fcf1809de3  index/indian-index/raw/github/sensex-historical-data/1min/2026/SENSEX_1min_2026-10.csv
 c22e8932545779df15211e501b211d2f30e2608c49225fc556bb76e2325dc609  index/indian-index/raw/github/sensex-historical-data/1min/2026/SENSEX_1min_2026-11.csv
-b30aa101fe85092ea29e7a956da15e4ce46bda6f3bde17dd23d5b38cd5e3ed9e  index/indian-index/raw/github/sensex-historical-data/1min/2026/SENSEX_1min_2026-12.csv
+a989f56471796aaecfefc76242e3434247bb7179894b5ee675195b9b8302c45f  index/indian-index/raw/github/sensex-historical-data/1min/2026/SENSEX_1min_2026-12.csv
 6971476a3d309b79d1234e4574a47e3ebeef1ff4eb4c0444d32950fbdb1ba88b  index/indian-index/raw/github/sensex-historical-data/LICENSE.txt
 06df8146b189a94de6c161341467bd5eb7db27126494c5eb8915c3d501615d1a  index/indian-index/raw/github/sensex-historical-data/README.md
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  index/indian-index/raw/github/sensex-historical-data/parquet/.gitkeep
